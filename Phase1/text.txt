@@ -1,0 +1,6 @@
+LLD principle: An object should be created in a valid state and remain in a valid state throughout its lifetime.
+Keyword	Purpose
+private	Restricts external access
+final	Prevents reassignment after initialization
+static	Makes a member belong to the class
+static final	Commonly used for class-level constants
